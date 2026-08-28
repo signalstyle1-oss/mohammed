@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Signal Style</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <i class="fas fa-signal"></i>
+                    <span>Signal Style</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get in Touch with Signal Style</p>
+        </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="contact-info-section">
+        <div class="container">
+            <div class="contact-info-grid">
+                <div class="contact-info-card">
+                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <h3>Location</h3>
+                    <p>Abu Dhabi</p>
+                    <p>United Arab Emirates</p>
+                </div>
+                <div class="contact-info-card">
+                    <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                    <h3>Phone</h3>
+                    <p><a href="tel:+971529940027">+971 52 994 0027</a></p>
+                    <p class="contact-hours">Available 24/7</p>
+                </div>
+                <div class="contact-info-card">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <h3>Email</h3>
+                    <p><a href="mailto:signalstyle1@gmail.com">signalstyle1@gmail.com</a></p>
+                    <p class="contact-hours">We respond within 24 hours</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="contact-form-wrapper">
+                <div class="form-content">
+                    <h2>Send us a Message</h2>
+                    <p>Have a question or project inquiry? Fill out the form below and we'll get back to you promptly.</p>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="company">Company Name</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Service of Interest *</label>
+                            <select id="service" name="service" required>
+                                <option value="">-- Select a Service --</option>
+                                <option value="water-relocation">Water Relocation Systems</option>
+                                <option value="stormwater">Stormwater & Drainage Infrastructure</option>
+                                <option value="electromechanical">Electromechanical Works</option>
+                                <option value="general-contracting">General Contracting & Maintenance</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-button">Send Message</button>
+                    </form>
+                    
+                    <div id="formMessage" class="form-message" style="display:none;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Areas Map -->
+    <section class="service-areas">
+        <div class="container">
+            <h2>Service Areas</h2>
+            <div class="areas-grid">
+                <div class="area-card">
+                    <h4>Abu Dhabi</h4>
+                    <p>Primary service area covering all zones</p>
+                </div>
+                <div class="area-card">
+                    <h4>Al Ain</h4>
+                    <p>Extended services and project coverage</p>
+                </div>
+                <div class="area-card">
+                    <h4>Khalifa City</h4>
+                    <p>Specialized infrastructure solutions</p>
+                </div>
+                <div class="area-card">
+                    <h4>MBZ City</h4>
+                    <p>Major development zone services</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Contact Us -->
+    <section class="why-contact">
+        <div class="container">
+            <h2>Why Partner With Signal Style?</h2>
+            <div class="why-grid">
+                <div class="why-item">
+                    <i class="fas fa-clock"></i>
+                    <h4>Rapid Response</h4>
+                    <p>Quick turnaround on inquiries and project estimates</p>
+                </div>
+                <div class="why-item">
+                    <i class="fas fa-users"></i>
+                    <h4>Expert Team</h4>
+                    <p>Direct communication with experienced engineers</p>
+                </div>
+                <div class="why-item">
+                    <i class="fas fa-check-circle"></i>
+                    <h4>Proven Track Record</h4>
+                    <p>Over 50 completed projects with 100% satisfaction</p>
+                </div>
+                <div class="why-item">
+                    <i class="fas fa-handshake"></i>
+                    <h4>Client-Focused</h4>
+                    <p>Transparent communication and detailed reporting</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Signal Style</h4>
+                    <p>General Contracting & Maintenance</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Phone: +971 52 994 0027</p>
+                    <p>Email: signalstyle1@gmail.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Location</h4>
+                    <p>Abu Dhabi, UAE</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Signal Style. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formMessage = document.getElementById('formMessage');
+            const formData = new FormData(this);
+            
+            // Simulate form submission (in real implementation, would send to server)
+            formMessage.textContent = 'Thank you for your message! We will contact you within 24 hours.';
+            formMessage.className = 'form-message success';
+            formMessage.style.display = 'block';
+            
+            this.reset();
+            
+            setTimeout(() => {
+                formMessage.style.display = 'none';
+            }, 5000);
+        });
+    </script>
+</body>
+</html>
